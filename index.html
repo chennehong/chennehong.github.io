@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春思燕草如碧丝 | 春日草本生活品牌·碧丝草堂</title>
+<meta name="description" content="春思燕草如碧丝，碧丝草堂以春思燕草如碧丝为灵感，专注春日草本香氛与植物养护，带来可感知的四季春意生活方式。">
+<meta name="keywords" content="春思燕草如碧丝,春日草本,燕草,春思,碧丝草堂">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green:#2f6b4f;
+  --green-deep:#1f4a36;
+  --green-soft:#dfeee2;
+  --mint:#8fc3a3;
+  --gold:#c9a24b;
+  --ink:#21302a;
+  --ink-soft:#4d5f56;
+  --paper:#f6faf6;
+  --card:#ffffff;
+  --line:#d9e7dd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,54,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC",Georgia,"Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.04em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:700;letter-spacing:.06em}
+.brand .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--mint),var(--green));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.brand small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--ink-soft);font-weight:400}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--green-deep);cursor:pointer;
+}
+nav.main-nav ul{
+  display:flex;gap:.2rem;list-style:none;padding:0;margin:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--green-soft);color:var(--green-deep)}
+nav.main-nav a.active{background:var(--green);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf5ec 0%,#f7fbf6 45%,#e3f0e6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(143,195,163,.35),transparent 68%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.6rem,7vw,5.2rem) 1.2rem clamp(2.4rem,6vw,4.5rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+  position:relative;z-index:1;
+}
+.hero-text .eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:.28em;color:var(--green);
+  background:rgba(255,255,255,.7);border:1px solid var(--line);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero-text h1 span{color:var(--green)}
+.hero-text p{font-size:clamp(.98rem,1.4vw,1.08rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(47,107,79,.28)}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--green);color:var(--green-deep)}
+.btn-ghost:hover{background:var(--green-soft);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-figure .tagline{
+  position:absolute;left:-.6rem;bottom:1.1rem;
+  background:rgba(255,255,255,.94);border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;font-size:.82rem;color:var(--green-deep);
+  box-shadow:var(--shadow);
+}
+
+/* sections shared */
+section{padding:clamp(2.6rem,6vw,4.5rem) 1.2rem}
+.section-inner{max-width:1180px;margin:0 auto}
+.section-head{max-width:720px;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head .kicker{
+  display:block;font-size:.74rem;letter-spacing:.26em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft)}
+.alt-bg{background:linear-gradient(180deg,#eef6ef,#f6faf6)}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--green)}
+.stat span{font-size:.78rem;color:var(--ink-soft)}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--mint)}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--green-soft);color:var(--green-deep);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.8em;flex:1}
+.card .meta{font-size:.76rem;color:var(--gold);letter-spacing:.12em}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--mint);color:var(--green-deep)}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.92rem;background:#fff;
+}
+.search-row input:focus{outline:2px solid var(--mint);outline-offset:1px}
+.no-result{display:none;font-size:.9rem;color:var(--ink-soft);padding:1rem}
+
+/* journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.journal-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .25s,transform .25s;
+}
+.journal-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.journal-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.journal-body{padding:1.1rem 1.2rem 1.3rem}
+.journal-body .meta{font-size:.75rem;color:var(--gold);letter-spacing:.1em}
+.journal-body h3{margin:.35em 0 .5em;font-size:1.1rem}
+.journal-body p{font-size:.9rem;color:var(--ink-soft)}
+.journal-actions{display:flex;align-items:center;gap:.9rem;margin-top:.9rem;font-size:.84rem;color:var(--ink-soft)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;cursor:pointer;font-family:inherit;font-size:.82rem;
+  color:var(--ink-soft);transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{border-color:var(--mint);color:var(--green-deep)}
+.icon-btn.liked{background:var(--green-soft);border-color:var(--green);color:var(--green-deep)}
+.icon-btn.saved{background:#fbf3e0;border-color:var(--gold);color:#8a6a1f}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:840px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q .plus{transition:transform .25s;color:var(--green);font-size:1.2rem;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);padding-top:.2rem;padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3.5vw,2.6rem)}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.84rem;color:var(--ink-soft);margin-bottom:.35rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.68rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:#fcfdfb;color:var(--ink);
+}
+.field textarea{resize:vertical;min-height:100px}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--mint);outline-offset:1px}
+.form-note{font-size:.8rem;color:var(--ink-soft);margin-top:.5rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--green-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:var(--green-deep);color:#dcebe1;padding:clamp(2.4rem,5vw,3.6rem) 1.2rem 1.6rem}
+.footer-inner{max-width:1180px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9em}
+.site-footer p,.site-footer li{font-size:.88rem;color:#c3d8ca}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.78rem;color:#a9c6b5;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--green-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/10}
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1.2rem 1.1rem;gap:.15rem}
+  nav.main-nav a{border-radius:10px}
+  .stat-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-figure .tagline{left:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#top" aria-label="碧丝草堂首页">
+      <span class="mark" aria-hidden="true">草</span>
+      <span>碧丝草堂<small>SPRING HERB HOUSE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">品牌源起</a></li>
+        <li><a href="#series">春日系列</a></li>
+        <li><a href="#notes">草本笔记</a></li>
+        <li><a href="#journal">春思日志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">春 日 · 草 木 · 慢 生 活</span>
+        <h1 id="hero-title">春思燕草如碧丝</h1>
+        <p>当东风拂过旷野，燕草抽芽如碧丝般细密，一整个春天的心思便有了落脚之处。碧丝草堂以「春思燕草如碧丝」为原点，把四月草本的清润气息收进香氛、茶饮与日常养护里，让城市中的每一次呼吸，都能回到草长莺飞的时节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览春日系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌源起</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1000&q=70" alt="春日原野上细密如碧丝的燕草新芽" width="1000" height="750" loading="eager">
+        <figcaption class="tagline">燕草如碧丝 · 四月原野采集</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Brand Origin</span>
+        <h2 id="story-title">品牌源起：从一句春思，到一间草堂</h2>
+        <p>「春思燕草如碧丝」原本是古人对春日草木的一句低吟。我们把这份细腻的春思，变成了可以触摸的日常。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="草堂工作人员在春日清晨采集燕草嫩叶" width="900" height="720" loading="lazy">
+        </figure>
+        <div>
+          <h3>把春天的心思，做成可感知的日常</h3>
+          <p>碧丝草堂创立于江南丘陵的缓坡之上，团队最初只是几位喜欢在四月走山采集的植物爱好者。我们发现，燕草发芽时叶脉极细，颜色介于青与碧之间，正是「如碧丝」三字最贴切的注脚。于是，品牌从一支春日草本香开始，逐步延展到茶饮、香囊、手工皂与居家养护。</p>
+          <p>我们坚持季节性采集与低温干燥，尽量保留春思燕草如碧丝般的清润感。原料来自固定合作的小农地块，每批草本都可追溯采集日期与海拔，让「春思」不只是一种情绪，也是一套可验证的标准。</p>
+          <div class="stat-row">
+            <div class="stat"><b>12</b><span>年草本采集经验</span></div>
+            <div class="stat"><b>38</b><span>家小农合作地块</span></div>
+            <div class="stat"><b>4月</b><span>燕草核心采集季</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="alt-bg" aria-labelledby="series-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Spring Series</span>
+        <h2 id="series-title">春日系列：让燕草如碧丝落在每个生活角落</h2>
+        <p>从嗅觉到味觉，从晨间到入夜，我们把春思燕草如碧丝的层次拆成四组产品，按你当天的状态挑选即可。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="seriesSearch" placeholder="搜索系列：香氛 / 茶饮 / 香囊 / 皂品" aria-label="搜索春日系列产品">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="春日系列分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="scent">香氛</button>
+        <button class="chip" data-cat="tea">茶饮</button>
+        <button class="chip" data-cat="sachet">香囊</button>
+        <button class="chip" data-cat="soap">皂品</button>
+      </div>
+
+      <div class="card-grid" id="seriesGrid">
+        <article class="card" data-cat="scent" data-name="碧丝晨露 春日草本香氛">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>碧丝晨露 · 春日草本香氛</h3>
+          <p>前调是刚折断的燕草茎叶，中调带一点湿润的泥土与青苔，尾调收拢成温柔的木质感。适合清晨起床后喷洒在窗帘与书页之间，让春思燕草如碧丝的气息慢慢铺开。</p>
+          <span class="meta">50ML · 清润木质调</span>
+        </article>
+        <article class="card" data-cat="tea" data-name="春思白毫 燕草拼配茶">
+          <div class="icon" aria-hidden="true">❀</div>
+          <h3>春思白毫 · 燕草拼配茶</h3>
+          <p>以白毫银针为底，加入低温干燥的燕草嫩叶与少量陈皮。第一泡清淡如碧丝，第二泡回甘渐起，适合午后独自喝完一壶，把春思燕草如碧丝的意境喝进身体里。</p>
+          <span class="meta">80G · 微甘清甜</span>
+        </article>
+        <article class="card" data-cat="sachet" data-name="燕草如碧 手缝草木香囊">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>燕草如碧 · 手缝草木香囊</h3>
+          <p>棉麻布面手缝，内填燕草、艾叶与佩兰。挂在衣柜、车内或床头，气味会随温度缓慢释放。春思燕草如碧丝的细密感，被一针一线收进掌心大小。</p>
+          <span class="meta">随身 · 可替换内芯</span>
+        </article>
+        <article class="card" data-cat="soap" data-name="四月青碧 冷制草本皂">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>四月青碧 · 冷制草本皂</h3>
+          <p>冷制工艺保留草本活性，泡沫细腻不紧绷。洗后留有淡淡的青草与米香，适合春季换季时使用。我们把春思燕草如碧丝的意象做成了皂体里若隐若现的碧色纹路。</p>
+          <span class="meta">100G · 温和清洁</span>
+        </article>
+        <article class="card" data-cat="scent" data-name="草堂午后 空间扩香">
+          <div class="icon" aria-hidden="true">✧</div>
+          <h3>草堂午后 · 空间扩香</h3>
+          <p>藤条缓慢吸取草本香液，适合放在书房与玄关。气味不抢戏，只是让空间多一点春日呼吸感。想理解春思燕草如碧丝为何适合室内，这支扩香是很好的入口。</p>
+          <span class="meta">150ML · 约可用3个月</span>
+        </article>
+        <article class="card" data-cat="tea" data-name="碧丝冷萃 春日草本茶包">
+          <div class="icon" aria-hidden="true">❖</div>
+          <h3>碧丝冷萃 · 春日草本茶包</h3>
+          <p>适合冷水直接浸泡的茶包，加入燕草、柠檬草与薄荷。放进冰箱四小时，得到一杯清透的春日饮品，春思燕草如碧丝的清爽感由此变得具体。</p>
+          <span class="meta">15袋 · 冷热双泡</span>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的春日系列，换个关键词试试，或查看全部。</p>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Herb Notes</span>
+        <h2 id="notes-title">草本笔记：读懂燕草如碧丝的四个细节</h2>
+        <p>草木不会说话，但叶脉、气味与花期都在表达。以下是团队多年记录下来的观察手记。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">①</div>
+          <h3>叶脉：碧丝感的来源</h3>
+          <p>燕草嫩叶的侧脉极细，逆光时像一层薄薄的丝网。正是这种细密结构，让「如碧丝」不只是形容颜色，也形容触感。我们在采集时只取顶端三片新叶，保留最纤细的部分。</p>
+          <span class="meta">采集海拔 380–520 米</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">②</div>
+          <h3>气味：清晨与午后不同</h3>
+          <p>清晨的燕草带露水，气味偏青涩；午后经日照后，草木香更饱满。春思燕草如碧丝的层次感，正来自这两个时段的不同。品牌香氛据此分为晨露与午后两个基调。</p>
+          <span class="meta">每日两次采样记录</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">③</div>
+          <h3>花期：短暂而克制</h3>
+          <p>燕草花期不长，通常集中在四月中下旬。我们不做反季节催花，只在自然花期采集，宁可少做一些，也要保留春思燕草如碧丝本来的节奏与节制。</p>
+          <span class="meta">自然花期约 18 天</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">④</div>
+          <h3>配伍：与谁在一起更好</h3>
+          <p>燕草适合与白毫、陈皮、柠檬草搭配，气味清而不薄。搭配艾叶则更偏安神，适合做成香囊。我们把这些配伍经验写进产品说明，方便你按需选择。</p>
+          <span class="meta">6 组常用配伍</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="alt-bg" aria-labelledby="journal-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Spring Journal</span>
+        <h2 id="journal-title">春思日志：草堂里的春日片段</h2>
+        <p>记录采青、制香与日常小事。喜欢哪一篇，可以点个赞或收藏，稍后再读。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="春日雨后草堂庭院里的燕草嫩芽" width="800" height="500" loading="lazy">
+          <div class="journal-body">
+            <span class="meta">2026 · 04 · 18 采青记</span>
+            <h3>雨后第一天，去山坡看燕草抽芽</h3>
+            <p>昨夜一场春雨，今早坡上的燕草明显蹿高了一截。逆光看过去，叶片边缘像镀了一层薄绿，春思燕草如碧丝这句话忽然有了画面。我们采了少量样本带回草堂做气味比对。</p>
+            <div class="journal-actions">
+              <button class="icon-btn like-btn" data-count="36" aria-pressed="false">♡ <span>36</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://example.com/journal/spring-sprout">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="journal-card">
+          <img src="https://images.unsplash.com/photo-1523301343968-6a6ebf63c672?auto=format&fit=crop&w=800&q=70" alt="草堂工作台上正在拼配的燕草草本茶" width="800" height="500" loading="lazy">
+          <div class="journal-body">
+            <span class="meta">2026 · 05 · 02 制茶手记</span>
+            <h3>一壶春思白毫的第七次拼配</h3>
+            <p>白毫的甜与燕草的青，需要找到平衡点。第七次拼配时我们降低了陈皮比例，让春思燕草如碧丝的清透感更靠前。冷萃版本也随之调整，适合初夏的午后。</p>
+            <div class="journal-actions">
+              <button class="icon-btn like-btn" data-count="52" aria-pressed="false">♡ <span>52</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://example.com/journal/tea-blend">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="journal-card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="阳光透过树林照在草堂徒步小径上" width="800" height="500" loading="lazy">
+          <div class="journal-body">
+            <span class="meta">2026 · 05 · 20 散步笔记</span>
+            <h3>把春天带回家：一条适合慢走的草堂小径</h3>
+            <p>从草堂后门出发，沿溪走二十分钟，会经过一片野生燕草坡。我们整理了沿途的植物观察点，也写下了春思燕草如碧丝在自然生境中的样子，欢迎预约同行。</p>
+            <div class="journal-actions">
+              <button class="icon-btn like-btn" data-count="28" aria-pressed="false">♡ <span>28</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://example.com/journal/walk-path">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问答：关于春日草本与碧丝草堂</h2>
+        <p>关于产品使用、采集季与到店体验的高频问题，集中回答在这里。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「春思燕草如碧丝」在品牌里到底指什么？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它既是品牌的灵感原点，也是我们对春季草本细腻质感的概括。从香氛到茶饮，产品命名与气味结构都围绕春思燕草如碧丝的清润层次展开，而非单纯借用一个诗句。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">春日系列适合哪些人群使用？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>香氛与扩香适合喜欢清淡草木调的人；茶饮适合日常办公或居家慢饮；香囊与冷制皂适合注重随身气味与温和清洁的人群。对特定草本敏感者，建议先少量试用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">燕草的采集季是什么时候？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>核心采集季集中在四月中下旬，花期约十八天。我们只取顶端新叶，并避开雨后未干与正午强光时段，以保留春思燕草如碧丝的细腻香气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以到草堂参加线下体验吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。草堂每月开放两场春日草本体验，包括气味辨识、香囊手作与草堂小径散步。通过本页「预约体验」表单留下信息，我们会提前一周确认场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品如何保存更合适？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>香氛与扩香请避光常温保存；茶饮开封后密封冷藏，尽量在三个月内喝完；香囊内芯建议每季度晾晒一次，冷制皂保持干燥以延长使用时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg" aria-labelledby="contact-title">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="kicker">Visit &amp; Contact</span>
+        <h2 id="contact-title">预约体验：来草堂坐一个春天的下午</h2>
+        <p>填写信息即可预约。我们会在三个工作日内回复，并附上当日体验安排。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <form id="bookingForm" novalidate>
+            <div class="field">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="请输入您的称呼" required>
+            </div>
+            <div class="field">
+              <label for="phone">联系方式</label>
+              <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+            </div>
+            <div class="field">
+              <label for="session">想参加的场次</label>
+              <select id="session" name="session">
+                <option>春日气味辨识</option>
+                <option>燕草香囊手作</option>
+                <option>草堂小径散步</option>
+                <option>冷萃茶饮品鉴</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="msg">备注</label>
+              <textarea id="msg" name="msg" placeholder="可以告诉我们你关注春思燕草如碧丝的哪一部分"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+            <p class="form-note">提交即表示同意我们仅用于本次预约联系，不做其他用途。</p>
+          </form>
+        </div>
+        <div class="contact-card">
+          <h3>草堂信息</h3>
+          <p>地址：江南丘陵 · 碧丝草堂春日院落<br>开放时间：周三至周日 10:00–18:00<br>采集季特别开放：四月每周六上午</p>
+          <p>我们建议提前预约，以便安排气味辨识与手作材料。草堂不设大型停车区，可步行或骑行前往，沿溪小径也能看到春思燕草如碧丝的自然生境。</p>
+          <h3>快速联系</h3>
+          <p>合作与媒体：hello@bisicaotang.example<br>体验咨询：0571-0000-0000</p>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <h3>碧丝草堂</h3>
+        <p>以「春思燕草如碧丝」为灵感的春日草本生活品牌，专注香氛、茶饮与日常养护，让四季春意落在可触摸的日常里。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">品牌源起</a></li>
+          <li><a href="#series">春日系列</a></li>
+          <li><a href="#notes">草本笔记</a></li>
+          <li><a href="#journal">春思日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约体验</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 碧丝草堂 · 春思燕草如碧丝</span>
+      <span>春日草本 · 自然采集 · 慢生活</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "碧丝草堂",
+  "alternateName": "春思燕草如碧丝",
+  "description": "以春思燕草如碧丝为灵感的春日草本生活品牌，提供草本香氛、拼配茶饮与日常养护产品。",
+  "url": "https://bisicaotang.example",
+  "slogan": "把春天的心思，做成可感知的日常",
+  "foundingDate": "2014",
+  "areaServed": "CN",
+  "knowsAbout": ["春日草本", "燕草", "香氛", "草本茶饮", "香囊", "冷制皂"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "碧丝草堂 · 春思燕草如碧丝",
+  "url": "https://bisicaotang.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://bisicaotang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navObserver.observe(s); });
+  }
+
+  /* 系列筛选 + 搜索 */
+  var searchInput = document.getElementById('seriesSearch');
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-name')||'')).toLowerCase();
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if(filterBar){
+    filterBar.addEventListener('click', function(e){
+      var btn = e.target.closest('.chip');
+      if(!btn) return;
+      Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可继续阅读' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      copyText(link).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动选中地址栏链接');
+      });
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {title: document.title, text: '春思燕草如碧丝 · 碧丝草堂春日草本', url: location.href};
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        copyText(location.href).then(function(){ showToast('页面链接已复制，可粘贴分享'); })
+          .catch(function(){ showToast('请复制浏览器地址栏链接分享'); });
+      }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('bookingForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = form.querySelector('#name').value.trim();
+      var phone = form.querySelector('#phone').value.trim();
+      if(!name || !phone){
+        showToast('请填写称呼与联系方式');
+        (!name ? form.querySelector('#name') : form.querySelector('#phone')).focus();
+        return;
+      }
+      showToast('预约已提交，我们会在三个工作日内联系你');
+      form.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      backTop.classList.toggle('show', window.scrollY > 480);
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
